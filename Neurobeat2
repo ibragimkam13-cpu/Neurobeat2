@@ -35,3 +35,4 @@ jobs:
           name: NEUROBEAT-APK
           path: src/app/build/outputs/apk/debug/app-debug.apk
 
+import android.media.audiofx.Visualizer;

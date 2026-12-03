@@ -35,3 +35,10 @@ jobs:
           name: NEUROBEAT-APK
           path: src/app/build/outputs/apk/debug/app-debug.apk
           
+      - name: Fix Visualizer import
+        run: |
+          FILE=src/app/src/main/java/com/neurobeat/app/MainActivity.java
+          sed -i '1i import android.media.audiofx.Visualizer;' "$FILE"
+
+      - name: Build APK
+        run: cd src && gradle assembleDebug
